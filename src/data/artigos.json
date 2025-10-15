@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "primeiro-artigo",
+    "title": "Primeiro Artigo",
+    "author": "Autor Exemplo",
+    "date": "2023-10-01",
+    "excerpt": "Resumo do primeiro artigo.",
+    "content": "<p>Conteúdo completo do primeiro artigo.</p>"
+  },
+  {
+    "slug": "segundo-artigo",
+    "title": "Segundo Artigo",
+    "author": "Outro Autor",
+    "date": "2023-10-02",
+    "excerpt": "Resumo do segundo artigo.",
+    "content": "<p>Conteúdo completo do segundo artigo.</p>"
+  }
+]
